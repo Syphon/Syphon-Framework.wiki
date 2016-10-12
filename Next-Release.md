@@ -8,12 +8,12 @@ State Handling for Core Profile
 
 Possible Strategies for handling State Changes: 
 
-* use a shared context
+### Use a shared context
 * Pro - we isolate some state in some cases 
 * Con - context changing overhead
 * Con - we still have to let the client draw with their own state in bind/unbind
 
-* we use a shared context / blit
+### Use a shared context / blit
 * Con - we remove old code paths
 * Con - context switching overhead
 * Pro - Blit is not render its super fast
